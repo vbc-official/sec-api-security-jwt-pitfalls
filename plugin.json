@@ -1,0 +1,17 @@
+{
+  "name": "sec-api-security-jwt-pitfalls",
+  "displayName": "Fixing JWT Signing, Expiration, Audience, and Revocation Pitfalls (Khắc phục lỗi ký, hết hạn, Audience và thu hồi JWT)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sec-api-security-jwt-pitfalls",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Fixing JWT Signing, Expiration, Audience, and Revocation Pitfalls | Khắc phục lỗi ký, hết hạn, Audience và thu hồi JWT - Kiểm toán và gia cố triển khai JSON Web Token (JWT) chống nhầm",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sec-api-security-jwt-pitfalls (Khắc phục lỗi ký, hết hạn, Audience và thu hồi JWT) to my current task",
+    "Validate inputs and checklist for sec-api-security-jwt-pitfalls"
+  ]
+}
